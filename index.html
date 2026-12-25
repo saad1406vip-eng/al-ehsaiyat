@@ -35,7 +35,6 @@
   <button class="tab" data-tab="training">🎓 التدريب</button>
   <button class="tab" data-tab="meetings">📝 المحاضر</button>
   <button class="tab" data-tab="staff">👥 الفريق</button>
-  <button class="tab" data-tab="settings">⚙️ الإعدادات</button>
 </nav>
 
 <!-- المعرف mainAppContainer يستخدم لإخفاء الواجهة عند الطباعة -->
@@ -407,35 +406,6 @@
     </div>
   </section>
 
-  <!-- الإعدادات -->
-  <section id="settings" class="tab-content">
-    <div class="card">
-      <h2>⚙️ الإعدادات</h2>
-
-      <div class="step-section">
-        <h3>📊 معاملات الموسمية (للتعبئة التلقائية)</h3>
-        <table class="input-table">
-          <tr><td>الصيف (يونيو - أغسطس)</td><td><input type="number" id="summer-factor" value="120"> %</td></tr>
-          <tr><td>الدراسة (سبتمبر - مايو)</td><td><input type="number" id="school-factor" value="100"> %</td></tr>
-          <tr><td>رمضان</td><td><input type="number" id="ramadan-factor" value="70"> %</td></tr>
-          <tr><td>عيد الفطر</td><td><input type="number" id="eid-fitr-factor" value="50"> %</td></tr>
-          <tr><td>عيد الأضحى</td><td><input type="number" id="eid-adha-factor" value="50"> %</td></tr>
-        </table>
-      </div>
-
-      <div class="step-section">
-        <h3>📊 نسب التوزيع</h3>
-        <table class="input-table">
-          <tr><td>نسبة السعوديين</td><td><input type="number" id="saudiRatio" value="90"> %</td></tr>
-          <tr><td>نسبة الطوارئ</td><td><input type="number" id="edRatio" value="40"> %</td></tr>
-          <tr><td>نسبة العيادات</td><td><input type="number" id="opdRatio" value="40"> %</td></tr>
-          <tr><td>نسبة التنويم</td><td><input type="number" id="inpRatio" value="20"> %</td></tr>
-        </table>
-      </div>
-
-      <button onclick="saveSettings()" class="btn-primary">💾 حفظ الإعدادات</button>
-    </div>
-  </section>
 
 </main>
 
